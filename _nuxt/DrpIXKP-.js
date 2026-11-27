@@ -1,0 +1,2 @@
+//# allFunctionsCalledOnLoad
+import{A as e,E as t,G as n,L as r,h as i,w as a,y as o,z as s}from"#entry";import{t as c}from"./By1E7L03.js";var l=Object.assign(e({__name:`CaseGrid`,props:{items:{}},setup(e){let l=e=>[`half`,`half-offset`,`full`][e%3];return(u,d)=>(r(),a(i,{tag:`div`,name:`cases-list`,class:`cases`},{default:n(()=>[(r(!0),t(o,null,s(e.items,(e,t)=>(r(),a(c,{key:e.slug,project:e,layout:l(t)},null,8,[`project`,`layout`]))),128))]),_:1}))}}),{__name:`CaseGrid`});export{l as t};

@@ -1,0 +1,2 @@
+//# allFunctionsCalledOnLoad
+import{A as e,E as t,L as n,W as r,c as i,l as a}from"#entry";var o=e({__name:`project`,async setup(e){let o,s,c=a(),l=typeof c.query.project==`string`?c.query.project:``;return[o,s]=r(()=>i(l?`/projects/${encodeURIComponent(l)}`:`/projects`,{redirectCode:301,replace:!0})),await o,s(),(e,r)=>(n(),t(`div`))}});export{o as default};
